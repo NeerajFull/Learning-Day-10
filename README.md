@@ -11,6 +11,6 @@
    - Fiber architecture introduction
 
 
-2. JS core
+2. ✅ JS core
    - Array.prototype.forEach() - Iterate over array
    - Array.prototype.find() - Find first matching element
